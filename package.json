@@ -1,0 +1,1 @@
+{ "name": "chesswow-web", "version": "1.0.0", "description": "ChessWow — хаотичные шахматы онлайн с рейтингом", "main": "server.js", "scripts": { "start": "node server.js" }, "engines": { "node": ">=16" }, "license": "MIT" }
